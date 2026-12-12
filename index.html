@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWBackup</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
+  h1 { margin-bottom: 0; }
+  .sub { color: #666; margin-top: 4px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 14px; color: #666; }
+</style>
+</head>
+<body>
+<h1>TWBackup</h1>
+<p class="sub">Personal tool: Twitch VOD &rarr; MP4 &rarr; YouTube</p>
+
+<p>TWBackup is a desktop application for Windows that runs entirely on the user's own computer. It lets the owner of a YouTube channel back up their Twitch VODs to that channel:</p>
+<ol>
+  <li>Download a Twitch VOD the user enters.</li>
+  <li>Convert it to MP4 with ffmpeg.</li>
+  <li>Split it into parts if it is longer than YouTube allows.</li>
+  <li>Upload the parts to the user's own YouTube channel, using the title, description, tags and privacy setting the user chooses.</li>
+</ol>
+
+<h2>How TWBackup uses Google data</h2>
+<p>TWBackup uses the <strong>YouTube API Services</strong>. When the user clicks "Connect YouTube account", they sign in with Google and grant TWBackup permission to upload videos to their channel. TWBackup only uses this permission to upload videos the user has queued, and to set those videos' details. It does not read, change or delete any other content on the account.</p>
+<p>The access token is kept only in a local file on the user's computer. TWBackup has no server: no Google user data is sent to the developer or to any third party.</p>
+<p>By using TWBackup you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<p><a href="privacy.html">Privacy Policy</a></p>
+
+<footer>TWBackup is not affiliated with Twitch, YouTube or Google.</footer>
+</body>
+</html>
